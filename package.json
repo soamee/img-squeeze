@@ -1,0 +1,32 @@
+{
+  "name": "img-squeeze",
+  "version": "1.0.0",
+  "description": "Batch image optimizer CLI. Resize, compress, and generate WebP/AVIF from PNG/JPG. Built on sharp.",
+  "type": "module",
+  "bin": {
+    "img-squeeze": "./bin/cli.js"
+  },
+  "keywords": [
+    "image",
+    "optimization",
+    "webp",
+    "avif",
+    "sharp",
+    "cli",
+    "compress",
+    "resize",
+    "batch"
+  ],
+  "author": "Soamee",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soamee/img-squeeze.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  }
+}
